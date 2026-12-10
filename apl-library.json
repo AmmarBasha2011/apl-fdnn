@@ -1,20 +1,20 @@
 {
-  "name": "fdnn",
-  "package": "FDNN",
-  "version": "1.0.0",
-  "title": "مكتبة fdnn للغة APL",
-  "description": "مكتبة FDNN للغة APL. كلمات عربية للغة APL تلف حزمة FDNN.",
-  "entry": "fdnn_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "FDNN"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "fdnn"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-fdnn"
+ "name": "fdnn",
+ "package": "FDNN",
+ "version": "1.0.0",
+ "title": "مكتبة fdnn للغة APL",
+ "description": "شبكات عصبية ضبابية عميقة بأسماء عربية: بناء الشبكة وطبقات اختزال الضرب.",
+ "entry": "fdnn_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "FDNN"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "fdnn"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-fdnn"
 }
